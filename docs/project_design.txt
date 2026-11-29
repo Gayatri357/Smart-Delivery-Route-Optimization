@@ -1,0 +1,39 @@
+
+SMART DELIVERY ROUTE OPTIMIZATION SYSTEM
+
+Student Name: Gayatri Raghav
+Roll Number: 2601560016
+Technology: Python
+Project Type: Data Structures and Algorithms Capstone
+
+PROJECT OBJECTIVE
+
+The objective of this project is to design and develop a delivery route optimization system that calculates efficient delivery routes and schedules delivery tasks using graph and optimization algorithms.
+
+DATA STRUCTURES
+
+1. Graph:
+   Represents delivery locations as vertices and roads as weighted edges.
+
+2. Dictionary:
+   Stores locations and their connected neighboring locations.
+
+3. Priority Queue / Min Heap:
+   Selects the location with the smallest tentative distance during shortest-path calculation.
+
+4. List:
+   Stores delivery records, route sequences and scheduling results.
+
+5. Hashing:
+   Uses dictionaries to quickly access locations and delivery information.
+
+ALGORITHMS
+
+1. Dijkstra's Shortest Path Algorithm
+2. Heap-based Dijkstra Algorithm
+3. Greedy Delivery Scheduling
+4. Graph Performance Benchmarking
+
+EXPECTED OUTPUT
+
+The system will display optimized delivery routes, delivery schedules, shortest distances, execution time and performance comparison charts.
